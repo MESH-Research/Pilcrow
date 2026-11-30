@@ -6749,9 +6749,9 @@ quansync@^1.0.0:
   integrity sha512-5xZacEEufv3HSTPQuchrvV6soaiACMFnq1H8wkVioctoH3TRha9Sz66lOxRwPK/qZj7HPiSveih9yAyh98gvqA==
 
 quasar@^2.6.0:
-  version "2.20.1"
-  resolved "https://registry.yarnpkg.com/quasar/-/quasar-2.20.1.tgz#0077407518e8596c99e24f049fac64b31303033b"
-  integrity sha512-C+uFyt9/D2B2Dad/c9tGSlyWLMsrz+ROJLm3FKFdY9i+vc1Mk2q/+JyHBmQnuvQCEpUrdiXqcWQbpmZhuvo60A==
+  version "2.36.0"
+  resolved "https://registry.yarnpkg.com/quasar/-/quasar-2.36.0.tgz#ac79c6fedc425134f43ab0be06bd0dc60eae4cb2"
+  integrity sha512-7wWVBvM9TI06HXxJrQ5n2ZajWp0WVYq+UfscbsgxOzziemhU1y0JFlVtCctXBFl79jbamNNUM55piSkYSUM2ww==
 
 queue-microtask@^1.2.2:
   version "1.2.3"
