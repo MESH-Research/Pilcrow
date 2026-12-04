@@ -58,6 +58,11 @@ server {
         log_not_found off;
     }
 
+    location /api/notify/request-review {
+        error_page 404 = @backend;
+        log_not_found off;
+    }
+
     location /graphiql {
         error_page 404 = @backend;
         log_not_found off;
