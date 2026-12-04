@@ -56,10 +56,7 @@ import type {
 } from "src/graphql/generated/graphql"
 
 type CommentWithTypename =
-  | InlineComment
-  | InlineCommentReply
-  | OverallComment
-  | OverallCommentReply
+  InlineComment | InlineCommentReply | OverallComment | OverallCommentReply
 
 interface Props {
   comment?: CommentWithTypename
